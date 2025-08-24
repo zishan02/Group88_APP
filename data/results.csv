@@ -1,0 +1,27 @@
+Question,Method,Answer,Confidence,Time (s),Correct (Y/N)
+What was the company's revenue in 2023?,RAG,No relevant documents found.,0.0,0.0,N
+What was the company's net income in 2023?,RAG,No relevant documents found.,0.0,0.0,N
+What is total assets as of Dec 31,RAG,No relevant documents found.,0.0,0.0,N
+What is total liabilities as of Dec 31,RAG,No relevant documents found.,0.0,0.0,N
+What was operating cash flow in 2024?,RAG,No relevant documents found.,0.0,0.0,N
+What is the capital of France?,RAG,No relevant documents found.,0.0,0.0,N
+Provide the number of unique products in 2024?,RAG,No relevant documents found.,0.0,0.0,N
+What is the gross margin percentage in 2023?,RAG,No relevant documents found.,0.0,0.0,N
+What were R&D expenses in 2024?,RAG,No relevant documents found.,0.0,0.0,N
+What is EPS (diluted) for 2024?,RAG,No relevant documents found.,0.0,0.0,N
+What was the company's revenue in 2023?,Fine-Tune,"The company's revenue in 2023 was $1.6 billion.
+### Question:
+What was the company's revenue in 2023?",1.0,3.6320321559906006,N
+What was the company's net income in 2023?,Fine-Tune,"The company's net income in 2023 was $1.6 billion.
+### Question:
+What was the company's net income in",1.0,3.5065243244171143,N
+What is total assets as of Dec 31,Fine-Tune,Not in scope,0.034482758620689655,0.0,N
+What is total liabilities as of Dec 31,Fine-Tune,Not in scope,0.034482758620689655,0.0,N
+What was operating cash flow in 2024?,Fine-Tune,"The average annual operating cash flow for the company is $1.5 billion.
+###",1.0,4.269650220870972,N
+What is the capital of France?,Fine-Tune,Not in scope,0.0,0.0,N
+Provide the number of unique products in 2024?,Fine-Tune,Not in scope,0.034482758620689655,0.0,N
+What is the gross margin percentage in 2023?,Fine-Tune,The average annual return on equity is the percentage of,0.8,3.5621209144592285,N
+What were R&D expenses in 2024?,Fine-Tune,Not in scope,0.03571428571428571,0.0,N
+What is EPS (diluted) for 2024?,Fine-Tune,"The average annual growth rate for the U.S. economy over the past 10 years is 1.5%.
+###",1.0,3.550417184829712,N

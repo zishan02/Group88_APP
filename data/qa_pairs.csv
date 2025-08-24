@@ -1,0 +1,6 @@
+question,answer,source_id
+What was the company's revenue in 2023?,$4.13 billion,AR2023_income_statement
+What was the company's net income in 2023?,$610 million,AR2023_income_statement
+What is total assets as of Dec 31, 2024?,$9.8 billion,AR2024_balance_sheet
+What is total liabilities as of Dec 31, 2024?,$5.2 billion,AR2024_balance_sheet
+What was operating cash flow in 2024?,$1.12 billion,AR2024_cashflow
